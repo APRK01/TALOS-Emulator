@@ -1,0 +1,9 @@
+build/
+*.dylib
+*.so
+*.dll
+*.gb
+*.gbc
+*.sav
+*.rom
+.DS_Store
